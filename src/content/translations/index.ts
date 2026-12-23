@@ -13,8 +13,11 @@ export interface Translations {
     ru: string;
   };
   hero: {
-    title: string;
     role: string;
+    name: string;
+    tagline: string;
+    description: string;
+    cta: string;
   };
   about: {
     title: string;
@@ -57,8 +60,11 @@ export const translations: Record<Lang, Translations> = {
       ru: 'Русский',
     },
     hero: {
-      title: 'Game Developer · Gameplay Developer · Software Engineer',
-      role: 'Crafting interactive experiences.',
+      role: 'GAME DEVELOPER · GAMEPLAY DEVELOPER',
+      name: 'VLADIMIR FROLOV',
+      tagline: 'I create worlds. I build the systems behind them.',
+      description: 'From gameplay mechanics to complex systems — I turn ideas into interactive experiences.',
+      cta: 'EXPLORE MY WORK',
     },
     about: {
       title: 'About me',
@@ -99,8 +105,11 @@ export const translations: Record<Lang, Translations> = {
       ru: 'Русский',
     },
     hero: {
-      title: 'Game Developer · Gameplay Developer · Software Engineer',
-      role: 'Создаю интерактивные проекты.',
+      role: 'РАЗРАБОТЧИК ИГР',
+      name: 'ВЛАДИМИР ФРОЛОВ',
+      tagline: 'Я создаю миры. Я создаю системы, стоящие за ними.',
+      description: 'От игровой механики до сложных систем — я превращаю идеи в интерактивный опыт.',
+      cta: 'МОИ РАБОТЫ',
     },
     about: {
       title: 'Обо мне',

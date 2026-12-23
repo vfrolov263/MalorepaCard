@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { LangProvider, useLang } from '@/content/translations/LangContext';
 import type { Lang } from '@/content/translations/LangContext';
 import { Header } from './components/Header';
+import { HeroSection } from './sections/HeroSection';
 import { translations } from '@/content/translations';
 import styles from './App.module.css';
 
@@ -26,24 +27,12 @@ function AppShell() {
     <div className={styles.shell}>
       <Header />
       <main className={styles.main} role="main">
-        {route === 'home' && <HomeSection />}
+        {route === 'home' && <HeroSection />}
         {route === 'projects' && <ProjectsSection />}
         {route === 'about' && <AboutSection />}
         {route === 'contact' && <ContactSection />}
       </main>
     </div>
-  );
-}
-
-function HomeSection() {
-  const { lang } = useLang();
-  return (
-    <section className={styles.section} id="home">
-      <div className={styles.hero}>
-        <h1>{translations[lang].hero.title}</h1>
-        <p className={styles.heroSub}>{translations[lang].hero.role}</p>
-      </div>
-    </section>
   );
 }
 
